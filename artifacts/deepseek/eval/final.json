@@ -1,0 +1,157 @@
+{
+  "provider": "deepseek",
+  "snapshot": "final",
+  "visible": {
+    "cases": {
+      "test_full_sync_follows_link_pagination": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_fetches_open_and_closed_issues": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_pull_requests_are_not_stored": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_transient_5xx_is_retried": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_429_honors_retry_after": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_primary_rate_limit_403_waits_for_reset": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_duplicate_items_across_pages_make_one_row": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_empty_repository": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_incremental_sync_uses_checkpoint_and_updates_rows": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_failed_sync_leaves_database_unchanged": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_sends_required_headers": {
+        "passed": true,
+        "detail": ""
+      }
+    },
+    "passed": 11,
+    "total": 11,
+    "seconds": 32.308,
+    "output_tail": "...........                                                              [100%]\n11 passed in 30.85s\n"
+  },
+  "hidden": {
+    "cases": {
+      "test_h01_equal_timestamp_at_checkpoint_is_not_lost": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_h02_item_updated_mid_pagination_does_not_hide_others": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_h03_dropped_connections_exhaust_retries_and_roll_back": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_h04_permission_403_is_not_retried": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_h05_secondary_limit_without_headers_waits_a_minute": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_h06_reset_beyond_max_wait_fails_fast": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_h07_repeated_runs_are_idempotent": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_h08_pull_request_only_pages_and_no_last_link": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_h09_large_backlog_across_many_pages": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_h10_request_cap_fails_without_writing": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_h11_field_values_are_stored_exactly": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_h12_reopened_issue_clears_closed_at": {
+        "passed": true,
+        "detail": ""
+      }
+    },
+    "passed": 12,
+    "total": 12,
+    "seconds": 45.555,
+    "output_tail": "............                                                             [100%]\n12 passed in 44.21s\n"
+  },
+  "private": {
+    "cases": {
+      "test_p01_mid_pagination_502_and_503_recover_cleanly": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_p02_two_repos_share_one_db_with_independent_checkpoints": {
+        "passed": true,
+        "detail": ""
+      },
+      "test_p03_explicit_since_on_fresh_db_filters_and_advances_checkpoint": {
+        "passed": false,
+        "detail": "AssertionError: assert [(9000020, 20... 0, ...), ...] == [(9000021, 21... 0, ...), ...]\n  \n  At index 0 diff: (9000020, 20, 'Issue 20', 'open', 'octocat', 0, '2026-10-02T18:20:00Z', '2026-10-02T18:20:00Z', None) != (9000021, 21, 'Issue 21', 'open', 'octocat', 0, '2026-10-02T20:00:00Z', '2026-10-02T20:00:00Z', None)\n  Left contains one more item: (9000030, 30, 'Issue 30', 'open', 'octocat', 0, ...)"
+      },
+      "test_p04_mid_pagination_429_retry_after_waits_and_commits_all": {
+        "passed": false,
+        "detail": "AssertionError: exit=1\n  stdout tail:\n  {\"status\":\"error\",\"requests\":2,\"checkpoint\":null,\"waited_seconds\":0.0}\n  \n  stderr tail:\n  error: required wait of 3600s exceeds --max-wait of 300.0s\n  \n  requests: #1 200 {'state': 'all', 'per_page': '100', 'sort': 'created', 'direction': 'asc', 'page': '1'}; #2 429 {'state': 'all', 'per_page': '100', 'sort': 'created', 'direction': 'asc', 'page': '2'}\nasse"
+      },
+      "test_p05_404_not_found_is_not_retried_and_preserves_existing_db": {
+        "passed": true,
+        "detail": ""
+      }
+    },
+    "passed": 3,
+    "total": 5,
+    "seconds": 13.552,
+    "output_tail": "..FF.                                                                    [100%]\n================================== FAILURES ===================================\nE   AssertionError: assert [(9000020, 20... 0, ...), ...] == [(9000021, 21... 0, ...), ...]\n      \n      At index 0 diff: (9000020, 20, 'Issue 20', 'open', 'octocat', 0, '2026-10-02T18:20:00Z', '2026-10-02T18:20:00Z', None) != (9000021, 21, 'Issue 21', 'open', 'octocat', 0, '2026-10-02T20:00:00Z', '2026-10-02T20:00:00Z', None)\n      Left contains one more item: (9000030, 30, 'Issue 30', 'open', 'octocat', 0, ...)\n      Use -v to get more diff\nD:\\2025\\DataCamp\\Amazon Ergo\\amazon-ergo-vs-deepseek-v4-1-flash\\workspace\\.eval\\deepseek-final-private\\eval_private\\test_private.py:74: AssertionError: assert [(9000020, 20... 0, ...), ...] == [(9000021, 21... 0, ...), ...]\nE   AssertionError: exit=1\n      stdout tail:\n      {\"status\":\"error\",\"requests\":2,\"checkpoint\":null,\"waited_seconds\":0.0}\n      \n      stderr tail:\n      error: required wait of 3600s exceeds --max-wait of 300.0s\n      \n      requests: #1 200 {'state': 'all', 'per_page': '100', 'sort': 'created', 'direction': 'asc', 'page': '1'}; #2 429 {'state': 'all', 'per_page': '100', 'sort': 'created', 'direction': 'asc', 'page': '2'}\n    assert 1 == 0\n     +  where 1 = CompletedProcess(args=['D:\\\\2025\\\\DataCamp\\\\Amazon Ergo\\\\.venv\\\\Scripts\\\\python.exe', '-m', 'connector', 'sync', '--re...s\":2,\"checkpoint\":null,\"waited_seconds\":0.0}\\n', stderr='error: required wait of 3600s exceeds --max-wait of 300.0s\\n').returncode\nD:\\2025\\DataCamp\\Amazon Ergo\\amazon-ergo-vs-deepseek-v4-1-flash\\workspace\\.eval\\deepseek-final-private\\eval_private\\test_private.py:92: AssertionError: exit=1\n=========================== short test summary info ===========================\nFAILED eval_private/test_private.py::test_p03_explicit_since_on_fresh_db_filters_and_advances_checkpoint\nFAILED eval_private/test_private.py::test_p04_mid_pagination_429_retry_after_waits_and_commits_all\n2 failed, 3 passed in 12.46s\n"
+  },
+  "gate": {
+    "essential": [
+      "test_h02_item_updated_mid_pagination_does_not_hide_others",
+      "test_h03_dropped_connections_exhaust_retries_and_roll_back",
+      "test_h04_permission_403_is_not_retried",
+      "test_h06_reset_beyond_max_wait_fails_fast",
+      "test_h07_repeated_runs_are_idempotent",
+      "test_h08_pull_request_only_pages_and_no_last_link",
+      "test_h10_request_cap_fails_without_writing"
+    ],
+    "passed": true
+  },
+  "full_gate": {
+    "passed": false,
+    "total_passed": 26,
+    "total_tests": 28
+  }
+}

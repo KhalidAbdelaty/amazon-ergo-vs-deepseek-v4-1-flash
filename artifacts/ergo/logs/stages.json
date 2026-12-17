@@ -1,0 +1,31 @@
+{
+  "build": {
+    "turns": 10,
+    "stop_reason": "model finished",
+    "seconds": 102.7,
+    "files": [
+      "__init__.py",
+      "__main__.py",
+      "cli.py",
+      "db.py",
+      "github.py",
+      "sync.py",
+      "util.py"
+    ]
+  },
+  "refine": {
+    "turns": 0,
+    "feedback_rounds": 0,
+    "stop_reason": "already passing",
+    "seconds": 0.0,
+    "files": [
+      "__init__.py",
+      "__main__.py",
+      "cli.py",
+      "db.py",
+      "github.py",
+      "sync.py",
+      "util.py"
+    ]
+  }
+}

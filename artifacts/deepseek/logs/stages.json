@@ -1,0 +1,39 @@
+{
+  "build": {
+    "turns": 7,
+    "stop_reason": "model finished",
+    "seconds": 227.2,
+    "files": [
+      "__init__.py",
+      "__main__.py",
+      "cli.py",
+      "client.py",
+      "config.py",
+      "errors.py",
+      "policy.py",
+      "records.py",
+      "store.py",
+      "sync.py",
+      "waits.py"
+    ]
+  },
+  "refine": {
+    "turns": 0,
+    "feedback_rounds": 0,
+    "stop_reason": "already passing",
+    "seconds": 0.0,
+    "files": [
+      "__init__.py",
+      "__main__.py",
+      "cli.py",
+      "client.py",
+      "config.py",
+      "errors.py",
+      "policy.py",
+      "records.py",
+      "store.py",
+      "sync.py",
+      "waits.py"
+    ]
+  }
+}

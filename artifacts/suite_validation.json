@@ -1,0 +1,40 @@
+{
+  "reference": {
+    "visible": "11/11",
+    "visible_failed": [],
+    "hidden": "12/12",
+    "hidden_failed": [],
+    "private": "5/5",
+    "private_failed": []
+  },
+  "since_without_overlap": {
+    "visible": "11/11",
+    "visible_failed": [],
+    "hidden": "11/12",
+    "hidden_failed": [
+      "test_h01_equal_timestamp_at_checkpoint_is_not_lost"
+    ],
+    "private": "5/5",
+    "private_failed": []
+  },
+  "ascending_pagination": {
+    "visible": "11/11",
+    "visible_failed": [],
+    "hidden": "11/12",
+    "hidden_failed": [
+      "test_h02_item_updated_mid_pagination_does_not_hide_others"
+    ],
+    "private": "5/5",
+    "private_failed": []
+  },
+  "retry_every_403": {
+    "visible": "11/11",
+    "visible_failed": [],
+    "hidden": "11/12",
+    "hidden_failed": [
+      "test_h04_permission_403_is_not_retried"
+    ],
+    "private": "5/5",
+    "private_failed": []
+  }
+}

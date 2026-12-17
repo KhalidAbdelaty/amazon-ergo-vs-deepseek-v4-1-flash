@@ -1,0 +1,52 @@
+{
+  "provider": "ergo",
+  "ran": true,
+  "repo": "pandas-dev/pandas",
+  "since": "2026-12-10T00:00:00Z",
+  "max_requests": 30,
+  "github_token_used": false,
+  "runs": [
+    {
+      "run": 1,
+      "started_utc": "2026-12-17T00:07:52+00:00",
+      "exit_code": 0,
+      "seconds": 24.12,
+      "summary_line": "{\"status\":\"ok\",\"requests\":22,\"checkpoint\":\"2026-12-17T00:05:59Z\",\"waited_seconds\":0.0}",
+      "db": {
+        "rows": 104,
+        "distinct_ids": 104,
+        "by_state": {
+          "closed": 32,
+          "open": 72
+        },
+        "updated_at_min": "2026-12-10T02:50:39Z",
+        "updated_at_max": "2026-12-17T00:05:59Z",
+        "checkpoint": "2026-12-17T00:05:59Z"
+      },
+      "stderr_tail": ""
+    },
+    {
+      "run": 2,
+      "started_utc": "2026-12-17T00:08:16+00:00",
+      "exit_code": 0,
+      "seconds": 1.73,
+      "summary_line": "{\"status\":\"ok\",\"requests\":1,\"checkpoint\":\"2026-12-17T00:05:59Z\",\"waited_seconds\":0.0}",
+      "db": {
+        "rows": 104,
+        "distinct_ids": 104,
+        "by_state": {
+          "closed": 32,
+          "open": 72
+        },
+        "updated_at_min": "2026-12-10T02:50:39Z",
+        "updated_at_max": "2026-12-17T00:05:59Z",
+        "checkpoint": "2026-12-17T00:05:59Z"
+      },
+      "stderr_tail": ""
+    }
+  ],
+  "hosts_contacted": [
+    "api.github.com"
+  ],
+  "model_requests_during_live_runs": 0
+}

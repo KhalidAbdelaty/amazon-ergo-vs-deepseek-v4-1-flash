@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+workspace/
+artifacts/live/*.duckdb
+*.duckdb
+*.duckdb.wal
+.pytest_cache/

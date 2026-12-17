@@ -1,0 +1,582 @@
+{
+  "providers": {
+    "ergo": {
+      "provider": "ergo",
+      "display_name": "Amazon Ergo 1.0",
+      "model": "global.amazon.ergo-1.0",
+      "reasoning_effort": "medium",
+      "max_output_tokens": 131072,
+      "pricing_windows_seen": [
+        "global"
+      ],
+      "requests": 12,
+      "failed_attempts": 0,
+      "tokens": {
+        "input": 254001,
+        "output": 227172,
+        "cache_read": 214797,
+        "cache_write": 39156,
+        "reasoning": 214083,
+        "reasoning_share_pct": 94.2
+      },
+      "cost_usd": 0.737,
+      "cost_peak_usd": 0.737,
+      "cost_offpeak_usd": 0.737,
+      "effective_output_tok_per_s": 375.0,
+      "time_s": {
+        "model_latency": 605.8,
+        "tool_execution": 0.1,
+        "api_retry_delays": 0.0,
+        "plan_request": 503.4,
+        "agent_stages_wall": 102.7,
+        "total_wall_plan_to_freeze": 606.1
+      },
+      "per_stage": {
+        "plan": {
+          "requests": 2,
+          "input": 25418,
+          "output": 196041,
+          "cache_read": 12705,
+          "cache_write": 12705,
+          "reasoning": 191762,
+          "cost_usd": 0.6044,
+          "cost_peak_usd": 0.6044,
+          "cost_offpeak_usd": 0.6044,
+          "latency_s": 503.4
+        },
+        "build": {
+          "requests": 10,
+          "input": 228583,
+          "output": 31131,
+          "cache_read": 202092,
+          "cache_write": 26451,
+          "reasoning": 22321,
+          "cost_usd": 0.1326,
+          "cost_peak_usd": 0.1326,
+          "cost_offpeak_usd": 0.1326,
+          "latency_s": 102.4
+        }
+      },
+      "tool_calls": {
+        "list_files": 1,
+        "write_file": 7,
+        "run_connector": 1
+      },
+      "tool_calls_total": 9,
+      "tool_errors": 1,
+      "tool_call_batches": {
+        "turns_with_tools": 9,
+        "parallel_batches_gt1": 0,
+        "max_batch_size": 1,
+        "avg_batch_size": 1.0,
+        "per_turn": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "generated_code": {
+        "python_files": 7,
+        "total_lines": 898,
+        "files": [
+          "__init__.py",
+          "__main__.py",
+          "cli.py",
+          "db.py",
+          "github.py",
+          "sync.py",
+          "util.py"
+        ]
+      },
+      "stages": {
+        "build": {
+          "turns": 10,
+          "stop_reason": "model finished",
+          "seconds": 102.7,
+          "files": [
+            "__init__.py",
+            "__main__.py",
+            "cli.py",
+            "db.py",
+            "github.py",
+            "sync.py",
+            "util.py"
+          ]
+        },
+        "refine": {
+          "turns": 0,
+          "feedback_rounds": 0,
+          "stop_reason": "already passing",
+          "seconds": 0.0,
+          "files": [
+            "__init__.py",
+            "__main__.py",
+            "cli.py",
+            "db.py",
+            "github.py",
+            "sync.py",
+            "util.py"
+          ]
+        }
+      },
+      "visible_progress": [
+        {
+          "source": "baseline",
+          "filter": null,
+          "passed": 11,
+          "failed": 0,
+          "errors": 0,
+          "total": 11,
+          "seconds": 34.989,
+          "at": 1797465969.7811532
+        }
+      ],
+      "eval": {
+        "snapshot1": null,
+        "final": {
+          "visible": "11/11",
+          "hidden": "11/12",
+          "private": "3/5",
+          "total": "25/28",
+          "gate": true,
+          "full_gate": false
+        }
+      },
+      "live": {
+        "provider": "ergo",
+        "ran": true,
+        "repo": "pandas-dev/pandas",
+        "since": "2026-12-10T00:00:00Z",
+        "max_requests": 30,
+        "github_token_used": false,
+        "runs": [
+          {
+            "run": 1,
+            "started_utc": "2026-12-17T00:07:52+00:00",
+            "exit_code": 0,
+            "seconds": 24.12,
+            "summary_line": "{\"status\":\"ok\",\"requests\":22,\"checkpoint\":\"2026-12-17T00:05:59Z\",\"waited_seconds\":0.0}",
+            "db": {
+              "rows": 104,
+              "distinct_ids": 104,
+              "by_state": {
+                "closed": 32,
+                "open": 72
+              },
+              "updated_at_min": "2026-12-10T02:50:39Z",
+              "updated_at_max": "2026-12-17T00:05:59Z",
+              "checkpoint": "2026-12-17T00:05:59Z"
+            },
+            "stderr_tail": ""
+          },
+          {
+            "run": 2,
+            "started_utc": "2026-12-17T00:08:16+00:00",
+            "exit_code": 0,
+            "seconds": 1.73,
+            "summary_line": "{\"status\":\"ok\",\"requests\":1,\"checkpoint\":\"2026-12-17T00:05:59Z\",\"waited_seconds\":0.0}",
+            "db": {
+              "rows": 104,
+              "distinct_ids": 104,
+              "by_state": {
+                "closed": 32,
+                "open": 72
+              },
+              "updated_at_min": "2026-12-10T02:50:39Z",
+              "updated_at_max": "2026-12-17T00:05:59Z",
+              "checkpoint": "2026-12-17T00:05:59Z"
+            },
+            "stderr_tail": ""
+          }
+        ],
+        "hosts_contacted": [
+          "api.github.com"
+        ],
+        "model_requests_during_live_runs": 0
+      }
+    },
+    "deepseek": {
+      "provider": "deepseek",
+      "display_name": "DeepSeek V4.1 Flash (1214)",
+      "model": "deepseek-flash",
+      "reasoning_effort": "high",
+      "max_output_tokens": 65536,
+      "pricing_windows_seen": [
+        "off_peak"
+      ],
+      "requests": 8,
+      "failed_attempts": 0,
+      "tokens": {
+        "input": 586667,
+        "output": 99328,
+        "cache_read": 522112,
+        "cache_write": 0,
+        "reasoning": 83647,
+        "reasoning_share_pct": 84.2
+      },
+      "cost_usd": 0.0708,
+      "cost_peak_usd": 0.1417,
+      "cost_offpeak_usd": 0.0708,
+      "effective_output_tok_per_s": 241.1,
+      "time_s": {
+        "model_latency": 411.9,
+        "tool_execution": 14.3,
+        "api_retry_delays": 0.0,
+        "plan_request": 199.3,
+        "agent_stages_wall": 227.2,
+        "total_wall_plan_to_freeze": 426.5
+      },
+      "per_stage": {
+        "plan": {
+          "requests": 1,
+          "input": 11986,
+          "output": 30628,
+          "cache_read": 0,
+          "cache_write": 0,
+          "reasoning": 24754,
+          "cost_usd": 0.0202,
+          "cost_peak_usd": 0.0403,
+          "cost_offpeak_usd": 0.0202,
+          "latency_s": 199.3
+        },
+        "build": {
+          "requests": 7,
+          "input": 574681,
+          "output": 68700,
+          "cache_read": 522112,
+          "cache_write": 0,
+          "reasoning": 58893,
+          "cost_usd": 0.0507,
+          "cost_peak_usd": 0.1013,
+          "cost_offpeak_usd": 0.0507,
+          "latency_s": 212.6
+        }
+      },
+      "tool_calls": {
+        "list_files": 1,
+        "read_file": 1,
+        "write_file": 12,
+        "run_connector": 5
+      },
+      "tool_calls_total": 19,
+      "tool_errors": 0,
+      "tool_call_batches": {
+        "turns_with_tools": 6,
+        "parallel_batches_gt1": 4,
+        "max_batch_size": 11,
+        "avg_batch_size": 3.17,
+        "per_turn": [
+          2,
+          11,
+          2,
+          1,
+          1,
+          2
+        ]
+      },
+      "generated_code": {
+        "python_files": 11,
+        "total_lines": 1035,
+        "files": [
+          "__init__.py",
+          "__main__.py",
+          "cli.py",
+          "client.py",
+          "config.py",
+          "errors.py",
+          "policy.py",
+          "records.py",
+          "store.py",
+          "sync.py",
+          "waits.py"
+        ]
+      },
+      "stages": {
+        "build": {
+          "turns": 7,
+          "stop_reason": "model finished",
+          "seconds": 227.2,
+          "files": [
+            "__init__.py",
+            "__main__.py",
+            "cli.py",
+            "client.py",
+            "config.py",
+            "errors.py",
+            "policy.py",
+            "records.py",
+            "store.py",
+            "sync.py",
+            "waits.py"
+          ]
+        },
+        "refine": {
+          "turns": 0,
+          "feedback_rounds": 0,
+          "stop_reason": "already passing",
+          "seconds": 0.0,
+          "files": [
+            "__init__.py",
+            "__main__.py",
+            "cli.py",
+            "client.py",
+            "config.py",
+            "errors.py",
+            "policy.py",
+            "records.py",
+            "store.py",
+            "sync.py",
+            "waits.py"
+          ]
+        }
+      },
+      "visible_progress": [
+        {
+          "source": "baseline",
+          "filter": null,
+          "passed": 11,
+          "failed": 0,
+          "errors": 0,
+          "total": 11,
+          "seconds": 32.965,
+          "at": 1797464961.8223627
+        }
+      ],
+      "eval": {
+        "snapshot1": null,
+        "final": {
+          "visible": "11/11",
+          "hidden": "12/12",
+          "private": "3/5",
+          "total": "26/28",
+          "gate": true,
+          "full_gate": false
+        }
+      },
+      "live": {
+        "provider": "deepseek",
+        "ran": true,
+        "repo": "pandas-dev/pandas",
+        "since": "2026-12-10T00:00:00Z",
+        "max_requests": 30,
+        "github_token_used": false,
+        "runs": [
+          {
+            "run": 1,
+            "started_utc": "2026-12-16T23:51:31+00:00",
+            "exit_code": 0,
+            "seconds": 24.82,
+            "summary_line": "{\"status\":\"ok\",\"requests\":22,\"checkpoint\":\"2026-12-16T23:21:36Z\",\"waited_seconds\":0.0}",
+            "db": {
+              "rows": 103,
+              "distinct_ids": 103,
+              "by_state": {
+                "closed": 32,
+                "open": 71
+              },
+              "updated_at_min": "2026-12-10T02:50:39Z",
+              "updated_at_max": "2026-12-16T23:21:36Z",
+              "checkpoint": "2026-12-16T23:21:36Z"
+            },
+            "stderr_tail": ""
+          },
+          {
+            "run": 2,
+            "started_utc": "2026-12-16T23:51:56+00:00",
+            "exit_code": 0,
+            "seconds": 2.05,
+            "summary_line": "{\"status\":\"ok\",\"requests\":1,\"checkpoint\":\"2026-12-16T23:21:36Z\",\"waited_seconds\":0.0}",
+            "db": {
+              "rows": 103,
+              "distinct_ids": 103,
+              "by_state": {
+                "closed": 32,
+                "open": 71
+              },
+              "updated_at_min": "2026-12-10T02:50:39Z",
+              "updated_at_max": "2026-12-16T23:21:36Z",
+              "checkpoint": "2026-12-16T23:21:36Z"
+            },
+            "stderr_tail": ""
+          }
+        ],
+        "hosts_contacted": [
+          "api.github.com"
+        ],
+        "model_requests_during_live_runs": 0
+      }
+    }
+  },
+  "historical_baseline_ergo_dec3": {
+    "model": "global.amazon.ergo-1.0",
+    "reasoning_effort": "medium",
+    "max_completion_tokens": 65536,
+    "requests": 11,
+    "failed_attempts": 0,
+    "tokens": {
+      "input": 267723,
+      "output": 200450,
+      "cache_read": 216618,
+      "cache_write": 51061,
+      "reasoning_reported": 183799
+    },
+    "usage_fields_returned": [
+      "completion_tokens",
+      "completion_tokens_details",
+      "completion_tokens_details.accepted_prediction_tokens",
+      "completion_tokens_details.audio_tokens",
+      "completion_tokens_details.reasoning_tokens",
+      "completion_tokens_details.rejected_prediction_tokens",
+      "prompt_tokens",
+      "prompt_tokens_details",
+      "prompt_tokens_details.audio_tokens",
+      "prompt_tokens_details.cache_write_tokens",
+      "prompt_tokens_details.cached_tokens",
+      "total_tokens"
+    ],
+    "cost_usd": 0.6717,
+    "per_stage": {
+      "plan": {
+        "requests": 4,
+        "input": 50836,
+        "output": 132539,
+        "cache_read": 38115,
+        "cache_write": 12705,
+        "cost_usd": 0.4147,
+        "latency_s": 367.6
+      },
+      "build": {
+        "requests": 7,
+        "input": 216887,
+        "output": 67911,
+        "cache_read": 178503,
+        "cache_write": 38356,
+        "cost_usd": 0.2571,
+        "latency_s": 186.5
+      }
+    },
+    "time_s": {
+      "model_latency": 554.1,
+      "tool_execution": 21.1,
+      "api_retry_delays": 0.0,
+      "plan_request": 367.6,
+      "agent_stages_wall": 209.9,
+      "experiment_wall_plan_to_freeze": 577.5
+    },
+    "tool_calls": {
+      "list_files": 1,
+      "read_file": 2,
+      "write_file": 9,
+      "run_connector": 5,
+      "run_visible_tests": 1
+    },
+    "tool_calls_total": 18,
+    "tool_errors": 1,
+    "stages": {
+      "build": {
+        "turns": 7,
+        "stop_reason": "model finished",
+        "seconds": 209.0,
+        "files": [
+          "__init__.py",
+          "__main__.py",
+          "cli.py",
+          "github.py",
+          "model.py",
+          "store.py",
+          "sync.py",
+          "timeutil.py"
+        ]
+      },
+      "refine": {
+        "turns": 0,
+        "feedback_rounds": 0,
+        "stop_reason": "already passing",
+        "seconds": 0.9,
+        "files": [
+          "__init__.py",
+          "__main__.py",
+          "cli.py",
+          "github.py",
+          "model.py",
+          "store.py",
+          "sync.py",
+          "timeutil.py"
+        ]
+      }
+    },
+    "visible_progress": [
+      {
+        "run": 0,
+        "source": "baseline",
+        "passed": 11,
+        "failed": 0
+      }
+    ],
+    "eval": {
+      "snapshot1": null,
+      "final": {
+        "visible": "11/11",
+        "hidden": "12/12",
+        "gate": true
+      }
+    },
+    "live": {
+      "ran": true,
+      "repo": "pandas-dev/pandas",
+      "since": "2026-11-26T00:00:00Z",
+      "max_requests": 30,
+      "github_token_used": false,
+      "runs": [
+        {
+          "run": 1,
+          "started_utc": "2026-12-03T13:14:11+00:00",
+          "exit_code": 0,
+          "seconds": 10.63,
+          "summary_line": "{\"status\":\"ok\",\"requests\":5,\"checkpoint\":\"2026-12-03T12:40:52Z\",\"waited_seconds\":0}",
+          "db": {
+            "rows": 211,
+            "distinct_ids": 211,
+            "by_state": {
+              "closed": 66,
+              "open": 145
+            },
+            "updated_at_min": "2026-11-26T01:08:58Z",
+            "updated_at_max": "2026-12-03T12:40:52Z",
+            "checkpoint": "2026-12-03T12:40:52Z"
+          },
+          "stderr_tail": ""
+        },
+        {
+          "run": 2,
+          "started_utc": "2026-12-03T13:14:22+00:00",
+          "exit_code": 0,
+          "seconds": 2.66,
+          "summary_line": "{\"status\":\"ok\",\"requests\":1,\"checkpoint\":\"2026-12-03T12:40:52Z\",\"waited_seconds\":0}",
+          "db": {
+            "rows": 211,
+            "distinct_ids": 211,
+            "by_state": {
+              "closed": 66,
+              "open": 145
+            },
+            "updated_at_min": "2026-11-26T01:08:58Z",
+            "updated_at_max": "2026-12-03T12:40:52Z",
+            "checkpoint": "2026-12-03T12:40:52Z"
+          },
+          "stderr_tail": ""
+        }
+      ],
+      "hosts_contacted": [
+        "api.github.com"
+      ],
+      "bedrock_requests_during_live_runs": 0
+    }
+  }
+}

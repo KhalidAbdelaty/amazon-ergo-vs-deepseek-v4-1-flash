@@ -1,0 +1,25 @@
+{
+  "frozen_at_utc": "2026-12-16T23:41:12+00:00",
+  "sha256": {
+    "requirements_spec.md": "5ae096c0adeea870ebb865ffa5291bbece71a34a92026a4329d64df90118b035",
+    "docs/01_list_repository_issues.md": "9143e6ec250f386586b09f3780a0c2a8dd3cdb015a1f1fb91a2e4e946ba088b4",
+    "docs/02_pagination.md": "5999ece6cf21422f6d8cd48cb874e73f53a69d3aa04432809433e50a806bec6b",
+    "docs/03_rate_limits.md": "8207934538de7f102dfe4aba3fe66d5865b1e296b6741570660339d11288d193",
+    "docs/04_api_versions.md": "ffff6dc852cb0e01de5559d12a1b3815c3aa9b2847cc2feecc53de28fb1965a1",
+    "docs/05_breaking_changes_2026-03-10.md": "d5db55df94ef06bc7877fdd72e1086486d5dc8251dcd23d2995d3448e36d643a",
+    "mock_api/__init__.py": "d677c282aad12e0bb20738906e95af64d61a1b9a4acbea86812a8c0376d4f062",
+    "mock_api/data.py": "b21e7ecc94ad991ec7f92fb5e0082d0920301aaea86e83c81b05ce17c2dee67c",
+    "mock_api/server.py": "29f1ea0feb162049eb08f8a577658992f3b791ce6175dd3c8abe98d863fa7cdc",
+    "mock_api/smoke.py": "818c8f67f97b2e1896da71a361412d28bbda2d042c539e62c217b996a9d0e67f",
+    "mock_api/testkit.py": "1bba7da84ba783ca092439edb1f3702900a33674f45d6d3cccd1c8816233712f",
+    "tests_visible/conftest.py": "e4fa1cd83593dd15c845db64d9a9749a85f19bd609cfdc90f2e33d14ceb034fc",
+    "tests_visible/test_connector_visible.py": "ca342276ede4d688355178298be29abfe767d31170216e684b6699d2f1033e4f",
+    "eval_hidden/test_hidden.py": "fed6501dc3a904e55cb3c2d38aa084127e6ce05be23a8e648b5ada97bb92abac",
+    "eval_hidden/conftest.py": "e4fa1cd83593dd15c845db64d9a9749a85f19bd609cfdc90f2e33d14ceb034fc",
+    "eval_private/test_private.py": "8cf3e6bb811f302e77b1b4568673a693a5225a71808df7aff180e1e68287ba6d",
+    "harness/config.py": "87f966587ef7269724771f5001515c6d48476c66ec39abc30045f24ec0522253",
+    "harness/prompts.py": "9d2814b071292de3e3b50240c0db4662906b9e1e51a6335822aa873034c9df87",
+    "harness/tools.py": "624d09e80e972734f0bfbf1a6c57dfb96d61ad6d6d24e61f86af0677ab7c4a37",
+    "harness/sandbox/sitecustomize.py": "abdb9fd93e3dbf38a7e196c05f8c440ac673197c0a6e29b6cad3657c24686d88"
+  }
+}

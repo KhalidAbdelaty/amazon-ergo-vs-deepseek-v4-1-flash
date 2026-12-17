@@ -1,0 +1,10 @@
+[
+  {
+    "at_utc": "2026-12-16T23:58:00+00:00",
+    "provider": "ergo",
+    "reason": "Controlled run Request #1 at max_completion_tokens=65,536 spent all 65,536 tokens on reasoning (finish_reason=length, 0 content chars, $0.2125). Raised Ergo max_output_tokens to its documented 131,072 maximum so Request #2 can complete the plan. Request #1 remains logged in artifacts/ergo/logs/requests.jsonl and included in Ergo's total cost.",
+    "files_changed": [
+      "harness/config.py"
+    ]
+  }
+]
